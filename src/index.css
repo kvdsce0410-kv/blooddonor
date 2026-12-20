@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-red: #E50920;
+  --color-dark-red: #B80016;
+  --color-hover-red: #CC081C;
+  --color-light-pink: #FFF0F2;
+  --color-soft-pink: #FFF5F6;
+  --color-pink-wave: #FCDCE1;
+  --color-sidebar-active: #FFE3E7;
+  --color-border-light: #F1D4D8;
+  --color-border-gray: #EAEAEE;
+  --color-text-dark: #191919;
+  --color-text-muted: #66666E;
+  --color-success-green: #159447;
+  --color-mint-bg: #EEFBF3;
+  --color-mint-border: #BFE7CD;
+  --color-info-blue: #1E78D6;
+  --color-blue-bg: #EFF7FF;
+  --color-blue-border: #C7E1FA;
+  --color-amber-text: #B45309;
+  --color-amber-bg: #FFF3DB;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #141416;
+    background-color: #FFF5F6;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+}
+
+.pink-wave-bg {
+  background:
+    radial-gradient(ellipse 65% 42% at 92% 4%, rgba(251, 210, 216, 0.55) 0%, rgba(251, 210, 216, 0) 70%),
+    radial-gradient(ellipse 75% 45% at 15% 96%, rgba(249, 198, 206, 0.45) 0%, rgba(249, 198, 206, 0) 72%),
+    linear-gradient(135deg, #FFFAFB 0%, #FFF3F5 55%, #FFEBEE 100%);
+}

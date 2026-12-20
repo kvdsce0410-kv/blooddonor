@@ -1,7 +1,0 @@
-# Copy to config/db.properties and enter your actual local MySQL credentials
-db.host=127.0.0.1
-db.port=3306
-db.name=blood_donor_finder
-db.username=YOUR_MYSQL_USERNAME
-db.password=YOUR_MYSQL_PASSWORD
-admin.setup.key=SBDF-ADMIN-2026
