@@ -2,5 +2,8 @@
   "name": "Smart Blood Donor Finder",
   "description": "Blood donation management web application connecting donors, blood seekers, and administrators with donor search, urgent blood requests, bloodstock tracking, donation camps, notifications, and live CSV reports.",
   "requestFramePermissions": [],
-  "capabilities": []
+  "capabilities": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
